@@ -1,0 +1,20 @@
+name: MotoGP15
+options:
+  bundleIdPrefix: id.kaiiiyy
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MotoGP15:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: id.kaiiiyy.motogp15
+        PRODUCT_NAME: MotoGP 15
+        INFOPLIST_KEY_CFBundleDisplayName: MotoGP 15
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
