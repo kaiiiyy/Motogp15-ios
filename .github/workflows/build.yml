@@ -26,7 +26,7 @@ jobs:
       - name: Package unsigned IPA
         run: |
           mkdir -p Payload
-          cp -R build/Build/Products/Release-iphoneos/MotoGP15.app Payload/
+          cp -R "build/Build/Products/Release-iphoneos/MotoGP 15.app" Payload/MotoGP15.app
           /usr/bin/zip -r MotoGP15-unsigned.ipa Payload
           rm -rf Payload
       - name: Upload IPA artifact
